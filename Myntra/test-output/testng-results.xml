@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-03T18:15:35 IST" name="Default suite" finished-at="2025-11-03T18:15:39 IST" duration-ms="3690">
+    <groups>
+    </groups>
+    <test started-at="2025-11-03T18:15:35 IST" name="Default test" finished-at="2025-11-03T18:15:39 IST" duration-ms="3690">
+      <class name="app_test.Appium_Myntra_Login">
+        <test-method is-config="true" signature="setup()[pri:0, instance:app_test.Appium_Myntra_Login@6ad82709]" started-at="2025-11-03T18:15:35 IST" name="setup" finished-at="2025-11-03T18:15:39 IST" duration-ms="3615" status="FAIL">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Error executing adbExec. Original error: 'Command 'C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe -P 5037 -s EYSWBYFQHEUWKZ6P shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 255'; Command output: Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+ 
+Host info: host: 'DESKTOP-P1DFJF6', ip: '10.138.196.254'
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=com.myntra.android.SplashActivity, appium:appPackage=com.myntra.android, appium:automationName=UiAutomator2, appium:deviceName=realme C11, appium:noReset=true, platformName=ANDROID, appium:platformVersion=15, appium:udid=EYSWBYFQHEUWKZ6P}], desiredCapabilities=Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}}]
+Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Error executing adbExec. Original error: 'Command 'C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe -P 5037 -s EYSWBYFQHEUWKZ6P shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 255'; Command output: Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+ 
+Host info: host: 'DESKTOP-P1DFJF6', ip: '10.138.196.254'
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=com.myntra.android.SplashActivity, appium:appPackage=com.myntra.android, appium:automationName=UiAutomator2, appium:deviceName=realme C11, appium:noReset=true, platformName=ANDROID, appium:platformVersion=15, appium:udid=EYSWBYFQHEUWKZ6P}], desiredCapabilities=Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}}]
+Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:140)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:133)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:102)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:182)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:250)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:274)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:163)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:89)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:101)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:113)
+at app_test.Appium_Myntra_Login.setup(Appium_Myntra_Login.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+at org.testng.TestRunner.run(TestRunner.java:612)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="openMyntraBagTest()[pri:1, instance:app_test.Appium_Myntra_Login@6ad82709]" started-at="2025-11-03T18:15:39 IST" name="openMyntraBagTest" finished-at="2025-11-03T18:15:39 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Error executing adbExec. Original error: 'Command 'C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe -P 5037 -s EYSWBYFQHEUWKZ6P shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 255'; Command output: Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+ 
+Host info: host: 'DESKTOP-P1DFJF6', ip: '10.138.196.254'
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=com.myntra.android.SplashActivity, appium:appPackage=com.myntra.android, appium:automationName=UiAutomator2, appium:deviceName=realme C11, appium:noReset=true, platformName=ANDROID, appium:platformVersion=15, appium:udid=EYSWBYFQHEUWKZ6P}], desiredCapabilities=Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}}]
+Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Error executing adbExec. Original error: 'Command 'C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe -P 5037 -s EYSWBYFQHEUWKZ6P shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 255'; Command output: Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+Security exception: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+
+java.lang.SecurityException: Permission denial: writing to settings requires:android.permission.WRITE_SECURE_SETTINGS
+at com.android.providers.settings.SettingsProvider.enforceWritePermission(SettingsProvider.java:2340)
+at com.android.providers.settings.SettingsProvider.mutateGlobalSetting(SettingsProvider.java:1405)
+at com.android.providers.settings.SettingsProvider.deleteGlobalSetting(SettingsProvider.java:1388)
+at com.android.providers.settings.SettingsProvider.call(SettingsProvider.java:603)
+at android.content.ContentProvider.call(ContentProvider.java:2162)
+at android.content.ContentProvider$Transport.call(ContentProvider.java:481)
+at com.android.providers.settings.SettingsService$MyShellCommand.deleteForUser(SettingsService.java:399)
+at com.android.providers.settings.SettingsService$MyShellCommand.onCommand(SettingsService.java:281)
+at android.os.ShellCommand.exec(ShellCommand.java:104)
+at com.android.providers.settings.SettingsService.onShellCommand(SettingsService.java:49)
+at android.os.Binder.shellCommand(Binder.java:881)
+at android.os.Binder.onTransact(Binder.java:765)
+at android.os.Binder.execTransactInternal(Binder.java:1021)
+at android.os.Binder.execTransact(Binder.java:994)
+ 
+Host info: host: 'DESKTOP-P1DFJF6', ip: '10.138.196.254'
+Build info: version: '4.12.1', revision: '8e34639b11'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=com.myntra.android.SplashActivity, appium:appPackage=com.myntra.android, appium:automationName=UiAutomator2, appium:deviceName=realme C11, appium:noReset=true, platformName=ANDROID, appium:platformVersion=15, appium:udid=EYSWBYFQHEUWKZ6P}], desiredCapabilities=Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}}]
+Capabilities {appActivity: com.myntra.android.SplashAc..., appPackage: com.myntra.android, automationName: UiAutomator2, deviceName: realme C11, noReset: true, platformName: ANDROID, platformVersion: 15, udid: EYSWBYFQHEUWKZ6P}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:140)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:133)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:102)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:182)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:250)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:274)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:163)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:89)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:101)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:113)
+at app_test.Appium_Myntra_Login.setup(Appium_Myntra_Login.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+at org.testng.TestRunner.run(TestRunner.java:612)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openMyntraBagTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:app_test.Appium_Myntra_Login@6ad82709]" started-at="2025-11-03T18:15:39 IST" name="tearDown" finished-at="2025-11-03T18:15:39 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- app_test.Appium_Myntra_Login -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
